@@ -25,5 +25,23 @@
     <td></td>
     <td></td>
     <td></td>
+    </tr>
+  <tr>
+    <td>Open Refine</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    </tr>  
+  <tr>
+    <td>NVivo</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>  
 </table>
