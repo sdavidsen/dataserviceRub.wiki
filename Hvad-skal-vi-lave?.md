@@ -1,4 +1,3 @@
-# Hvad skal vi lave?
 <table>
   <tr>
     <td></td>
@@ -8,7 +7,7 @@
     <td>Oktober</td>
     <td>November</td>
     <td>December</td>
-  <\tr>
+  </tr>
   <tr>
     <td></td>
     <td></td>
@@ -17,6 +16,5 @@
     <td></td>
     <td></td>
     <td></td>
-  <\tr>
-  
-<\table>
+  </tr>
+</table>
