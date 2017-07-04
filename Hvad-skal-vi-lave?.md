@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td></td>
-    <td collspan='2'></td>
+    <td colspan='2'></td>
     <td></td>
     <td></td>
     <td></td>
