@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td bgcolor='red'>Ide</td>    
+    <td bgcolor="#EF0000">Ide</td>    
     <td>I gang</td>
     <td>Færdig</td>
   </tr>
