@@ -1,5 +1,5 @@
 <table>
-  <tr>
+  <tr fontcolor='red'>
     <td></td>
     <td>Juli</td>
     <td>August</td>
