@@ -16,10 +16,7 @@
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
+    </tr>
   <tr>
     <td>Netvizz</td>
     <td></td>
