@@ -1,5 +1,14 @@
 <table>
   <tr>
+    <td colour='red'>Ide</td>    
+    <td>I gang</td>
+    <td>Færdig</td>
+  </tr>
+
+
+
+<table>
+  <tr>
     <td></td>
     <td>Juli</td>
     <td>August</td>
