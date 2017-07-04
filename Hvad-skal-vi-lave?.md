@@ -10,14 +10,23 @@
   </tr>
   <tr>
     <td>TCAT</td>
-    <td>Netvizz</td>
-    <td>Open Refine</td>
-    <td>NVivo</td>
-    <td>STATA</td>
-    <td>SPSS</td>
-    <td>Excel</td>
-    <td>Gephi</td>
-    <td>Hindenburg</td>
-    <td>Adobe CC</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
+  <tr>
+    <td>Netvizz</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
 </table>
