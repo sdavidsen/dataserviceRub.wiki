@@ -1,9 +1,10 @@
 <table>
   <tr>
-    <td font="color:blue">Ide</td>    
+    <td style="color:blue">Ide</td>    
     <td>I gang</td>
     <td>Færdig</td>
   </tr>
+</table>
 
 
 
