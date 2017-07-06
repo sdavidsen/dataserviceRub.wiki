@@ -172,7 +172,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>Google Dta Studio</td>
+    <td>Google Data Studio</td>
     <td></td>
     <td></td>
     <td></td>
